@@ -2,7 +2,9 @@
 // ==UserScript==
 // @name         Advent of Code - Stars Only Leaderboard
 // @namespace    https://adventofcode.com/
-// @version      1.4
+// @version      1.4.1
+// @updateURL    https://raw.githubusercontent.com/Sharpeye468/aoc-lb-fix-script/main/Advent%20of%20Code%20-%20Stars%20Only%20Leaderboard-1.4.user.js
+// @downloadURL  https://raw.githubusercontent.com/Sharpeye468/aoc-lb-fix-script/main/Advent%20of%20Code%20-%20Stars%20Only%20Leaderboard-1.4.user.js
 // @description  Sort private leaderboards by stars, randomize ties, and show competition rankings.
 // @match        https://adventofcode.com/*/leaderboard/private/view/*
 // @run-at       document-idle
